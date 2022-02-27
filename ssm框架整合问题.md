@@ -25,3 +25,6 @@ Apache Tomcat/8.5.53：
 ![image](https://user-images.githubusercontent.com/82630782/155868736-80dfb320-7a1d-4e15-b174-d36e338dea4c.png)
 
 需要将右边的包导入左边
+
+3.由于jquery版本太低导致点击事件无法实现
+![image](https://user-images.githubusercontent.com/82630782/155883215-58585c18-18bb-40f7-860d-87c8e2b40c26.png)
